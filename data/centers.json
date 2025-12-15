@@ -1,0 +1,29 @@
+[
+  {
+    "name": "臺北市親子館信義館",
+    "city": "臺北市",
+    "district": "信義區",
+    "address": "臺北市信義區市府路45號",
+    "phone": "02-1234-5678",
+    "website": "https://example.com/xinyi",
+    "description": "位於市政府附近，提供幼兒遊戲、閱讀角落與親職講座。"
+  },
+  {
+    "name": "新北市板橋親子館",
+    "city": "新北市",
+    "district": "板橋區",
+    "address": "新北市板橋區中山路一段200號",
+    "phone": "02-2345-6789",
+    "website": "https://example.com/banqiao",
+    "description": "寬敞的遊戲空間與教玩具借用服務，適合 0-6 歲幼兒。"
+  },
+  {
+    "name": "高雄市鳳山親子館",
+    "city": "高雄市",
+    "district": "鳳山區",
+    "address": "高雄市鳳山區青年路98號",
+    "phone": "07-345-6789",
+    "website": "https://example.com/fongshan",
+    "description": "結合戶外遊戲場與親職諮詢的多功能親子館。"
+  }
+]
